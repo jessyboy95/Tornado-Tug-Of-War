@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tornado Tug of War — Game Mode</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="panel">
+    <p class="eyebrow">Set up your match</p>
+    <h1>Choose a game mode</h1>
+    <p class="intro">Select how you want to play. You can change this any time.</p>
+    <div class="mode-grid" aria-label="Game modes">
+      <button class="mode-card" type="button" data-mode="AI"><span class="mode-icon" aria-hidden="true">🤖</span><strong>AI</strong><span>Play against the computer</span></button>
+      <button class="mode-card" type="button" data-mode="Multiplayer"><span class="mode-icon" aria-hidden="true">🌪️</span><strong>Multiplayer</strong><span>Challenge another player</span></button>
+      <button class="mode-card" type="button" data-mode="Practice"><span class="mode-icon" aria-hidden="true">🎯</span><strong>Practice</strong><span>Try things out at your pace</span></button>
+    </div>
+    <p class="selection-note" id="selection-note" aria-live="polite">Choose a mode to continue to tornado selection.</p>
+    <a class="button back-button" href="game%20menu.html">Back</a>
+  </main>
+</body>
+</html>
