@@ -14,12 +14,13 @@
       <div><p class="eyebrow">Live match · <span id="mode-label">Practice</span></p><h1>Tug of War</h1></div>
       <a class="button secondary" href="characters.html">Change Tornado</a>
     </header>
-    <p class="terrain-label" id="terrain-label">Summoning arena…</p>
-    <div class="arena-frame"><canvas id="arena-art" aria-label="A procedurally drawn tornado tug-of-war landscape"></canvas><span class="round-tag">ROUND 1</span></div>
-    <section class="matchup" aria-label="Matchup"><div><span class="team-caption">YOUR TORNADO</span><strong id="player-label">—</strong></div><span class="versus">VS</span><div class="opponent"><span class="team-caption">RIVAL</span><strong id="opponent-label">—</strong></div></section>
+    <p class="terrain-label" id="terrain-label">Generating terrain…</p>
+    <div class="arena-frame"><canvas id="arena-art" aria-label="Animated, code-drawn arena with tornadoes, terrain, and flying scenery"></canvas><span class="round-tag">ROUND 1</span></div>
+    <section class="matchup" aria-label="Matchup"><div><span class="team-caption">YOUR TORNADO</span><strong id="player-label">—</strong></div><span class="versus">VS</span><div class="opponent"><span class="team-caption">RIVAL AI</span><strong id="opponent-label">—</strong></div></section>
     <div class="tug-meter"><div class="meter-labels"><span id="meter-player">You</span><span>Balance</span><span>Rival</span></div><meter id="match-meter" min="-100" max="100" value="0" aria-label="Tug of war progress"></meter></div>
-    <p class="match-message" id="match-message" aria-live="polite">The arena is ready. Hit the button to pull!</p>
-    <div class="button-row arena-controls"><button class="button primary pull-button" id="pull-button" type="button">🌪️ Pull!</button><button class="button secondary" id="restart-match" type="button">Restart Match</button></div>
+    <p class="match-message" id="match-message" aria-live="polite">Move with W A S D. Pull to spin and lift scenery.</p>
+    <div class="button-row arena-controls"><button class="button primary pull-button" id="pull-button" type="button">Pull!</button><button class="button secondary" id="restart-match" type="button">Restart Match</button></div>
+    <p class="control-hint"><strong>W A S D</strong> move your tornado · <strong>Pull!</strong> spins your funnel forward and lifts scenery. The AI moves and tugs automatically.</p>
     <a class="menu-link" href="game%20menu.html">Back to menu</a>
   </main>
 </body>
