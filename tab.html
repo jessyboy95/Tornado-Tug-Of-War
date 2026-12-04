@@ -13,9 +13,18 @@
     <h1>Choose a game mode</h1>
     <p class="intro">Select how you want to play. You can change this any time.</p>
     <div class="mode-grid" aria-label="Game modes">
-      <button class="mode-card" type="button" data-mode="AI"><span class="mode-icon" aria-hidden="true">🤖</span><strong>AI</strong><span>Play against the computer</span></button>
-      <button class="mode-card" type="button" data-mode="Multiplayer"><span class="mode-icon" aria-hidden="true">🌪️</span><strong>Multiplayer</strong><span>Challenge another player</span></button>
-      <button class="mode-card" type="button" data-mode="Practice"><span class="mode-icon" aria-hidden="true">🎯</span><strong>Practice</strong><span>Try things out at your pace</span></button>
+      <button class="mode-card" type="button" data-mode="AI">
+        <span class="mode-art ai-art" aria-hidden="true"><i></i><i></i><i></i></span>
+        <strong>AI</strong><span>Play against the computer</span>
+      </button>
+      <button class="mode-card" type="button" data-mode="Multiplayer">
+        <span class="mode-art versus-art" aria-hidden="true"><i></i><i></i></span>
+        <strong>Multiplayer</strong><span>Challenge another player</span>
+      </button>
+      <button class="mode-card" type="button" data-mode="Practice">
+        <span class="mode-art target-art" aria-hidden="true"><i></i><i></i><i></i></span>
+        <strong>Practice</strong><span>Try things out at your pace</span>
+      </button>
     </div>
     <p class="selection-note" id="selection-note" aria-live="polite">Choose a mode to continue to tornado selection.</p>
     <a class="button back-button" href="game%20menu.html">Back</a>
